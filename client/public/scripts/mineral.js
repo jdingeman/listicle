@@ -13,9 +13,9 @@ const renderMineral = async () => {
         document.getElementById('image').src = mineral.image
         document.getElementById('name').textContent = mineral.name
         document.getElementById('description').innerHTML = `<i>${mineral.description}</i><br></br>`
-        document.getElementById('sellPrice').innerHTML = `<strong>Sell Price</strong>: ${mineral.sellPrice}`
+        document.getElementById('sellPrice').innerHTML = `<strong>Sell Price</strong>: ${mineral.sellprice}`
         document.getElementById('location').innerHTML = `<strong>Found in</strong>: ${mineral.location.join(', ')}`
-        document.getElementById('usedIn').innerHTML = `<strong>Used in</strong>: ${mineral.usedIn.join('<br>')}`
+        document.getElementById('usedIn').innerHTML = `<strong>Used in</strong>: ${mineral.usedin.join('<br>')}`
     } else {
         const message = document.createElement('h2')
         message.textContent = 'No Mineral Found. 😥'
